@@ -96,7 +96,7 @@ main { /* Caja principal centrada */
 }
 
 .comment small { /* Fecha del comentario */
-  color: gray; /* Color gris para la fecha */
+  color: gray; /* Color rojo para la fecha */
   display: block; /* Mostrar en nueva línea */
   margin-top: 6px; /* Separación superior */
 }
@@ -134,7 +134,7 @@ main { /* Caja principal centrada */
 
 /* Contenido del modal */
 .modal-content {
-  background: white; /* Fondo blanco */
+  background: white; /* Fondo gris oscuro*/
   padding: 20px; /* Espacio interno */
   border-radius: 8px; /* Bordes redondeados */
   width: 90%; /* Ancho flexible en mobile */
@@ -147,3 +147,4 @@ main { /* Caja principal centrada */
 
 /* Estilos para mensajes de error */
 .error { color: darkred; margin-top: 6px; font-size: 0.95rem; }
+
